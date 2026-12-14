@@ -262,6 +262,13 @@
       "url": "https://blog.cryppy.id/article/the-story-about-si-subur-an-iot-journey-into-fertility-tracking/"
     },
     {
+      "name": "Timeseries Lab",
+      "isActive": true,
+      "description": "A FastAPI web application for biomedical & healthcare time-series analysis. It pairs an editorial-style portfolio site (project write-ups, blog archive, contact form) with an interactive basal body temperature (BBT) forecasting sandbox that fits a state-space model to uploaded CSV data and renders the smoothed series plus a forecast band.",
+      "highlights": ["Monitoring", "Healthcare", "Machine Learning", "Fullstack", "Python"],
+      "url": "https://timeseries.cryppy.id/"
+    },
+    {
       "name": "Chat Marketplace Playground",
       "isActive": true,
       "description": "Webhook Transform is a lightweight, developer-friendly tool designed to simplify webhook testing and payload transformation for e-commerce integrations. Built for engineers working with multi-platform marketplaces, it bridges the gap between disparate webhook formats and your backend systems",
