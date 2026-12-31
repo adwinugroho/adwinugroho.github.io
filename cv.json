@@ -269,6 +269,13 @@
       "url": "https://timeseries.cryppy.id/"
     },
     {
+      "name": "Kecilin CLI",
+      "isActive": true,
+      "description": "A small command-line tool that shrinks PDF, JPG, and PNG files.For PDFs it recompresses the embedded images (JPEG and plain Flate RGB/Gray), downscales them, and compresses the PDF structure. This works especially well on scanned documents.",
+      "highlights": ["Command Line", "Backend", "Rust"],
+      "github": "https://github.com/adwinugroho/kecilin-cli"
+    },
+    {
       "name": "Chat Marketplace Playground",
       "isActive": true,
       "description": "Webhook Transform is a lightweight, developer-friendly tool designed to simplify webhook testing and payload transformation for e-commerce integrations. Built for engineers working with multi-platform marketplaces, it bridges the gap between disparate webhook formats and your backend systems",
